@@ -79,6 +79,7 @@
 - [Talkwalker](https://talkwalker.com) — Social media analytics and monitoring.
 - [Sprout Social](https://sproutsocial.com) — Social media management with competitor analytics.
 - [Mention](https://mention.com) — Brand and competitor social monitoring.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) — Review public reactions and comments on competitors’ LinkedIn posts in your Lead Scorer workspace from an AI agent over OAuth. Audience capture uses credits.
 - [Hootsuite](https://hootsuite.com) — Social media management with competitive benchmarking.
 - [Social Blade](https://socialblade.com) — YouTube, Twitch, and social media statistics. [Free tier]
 
