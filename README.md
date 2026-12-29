@@ -81,6 +81,7 @@
 - [Mention](https://mention.com) — Brand and competitor social monitoring.
 - [Hootsuite](https://hootsuite.com) — Social media management with competitive benchmarking.
 - [Social Blade](https://socialblade.com) — YouTube, Twitch, and social media statistics. [Free tier]
+- [UpvotePulse](https://upvotepulse.com/) — Independent read-only Reddit public data API, keyword monitoring service with private Atom feeds and webhook alerts, and hosted MCP server. [Free tier]
 
 ## Review & Sentiment Monitoring
 
